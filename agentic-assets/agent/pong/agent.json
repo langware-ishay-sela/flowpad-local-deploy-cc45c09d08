@@ -1,0 +1,11 @@
+{
+  "type": "agent",
+  "id": "f4307ba7-aa18-4b3b-9c7f-90968f3276c6",
+  "name": "pong",
+  "title": "Pong",
+  "description": "Replies with the exact token it is asked for.",
+  "worker_type": "claude",
+  "model": "anthropic/claude-haiku-4.5",
+  "permission_mode": "bypassPermissions",
+  "enabled": true
+}
